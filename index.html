@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      transition: background 0.5s ease;
+    }
+
+    .container {
+      text-align: center;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      background: black;
+      color: white;
+      cursor: pointer;
+    }
+
+    button:hover {
+      opacity: 0.8;
+    }
+
+    #colorName {
+      margin-top: 15px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+
+</style>
+<body>
+   
+
+ <div class="container">
+    <h2>Background Color Changer</h2>
+    <button onclick="changeColor()">Change Color</button>
+    <p id="colorName">Color: White</p>
+  </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
